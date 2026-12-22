@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <style>
+    polygon { fill: #050505; }
+    @media (prefers-color-scheme: dark) { polygon { fill: white; } }
+  </style>
+  <polygon points="50,0 62,21 85.36,14.64 79,38 100,50 79,62 85.36,85.36 62,79 50,100 38,79 14.64,85.36 21,62 0,50 21,38 14.64,14.64 38,21"/>
+</svg>

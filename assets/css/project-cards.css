@@ -1,0 +1,72 @@
+.tarjetas { font: 11px/1.2 var(--display-font); text-transform: uppercase; }
+.tarjetas > a { position: relative; min-width: 0; }
+.related.tarjetas { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25vw; margin-inline: 4%; }
+.ficha {
+  background: white;
+  border-radius: 4px;
+  --margen-ficha: min(24px, 1.25vw);
+  padding: var(--margen-ficha);
+  margin: calc(-.5 * var(--margen-ficha));
+  transition: transform .3s ease-out, box-shadow .3s ease-out;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  align-items: center;
+  column-gap: 6px;
+}
+.portada {
+  grid-column: 1 / -1;
+  aspect-ratio: 7 / 5;
+  width: 100%;
+  background: #f4f4f3;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.tarjetas .portada img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tarjetas h2 {
+  margin: 0;
+  padding: 0 6px;
+  justify-self: start;
+  background: #f8f1df;
+  font: 15px/1.2 var(--display-font);
+}
+.tarjetas > a:is(:hover, :focus-visible) h2 { background: #050505; color: white; }
+@media (any-hover: hover) {
+  .tarjetas > a:hover { z-index: 1; }
+  .tarjetas > a:hover .ficha {
+    box-shadow: -6px 12px 26px -6px rgb(0 0 0 / 18%), -2px 4px 9px -4px rgb(0 0 0 / 10%);
+  }
+}
+@media (any-hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tarjetas > a:hover .ficha { transform: translate(4px, -7px); }
+}
+.tarjetas time { margin-right: 6px; }
+.tarjetas p { grid-column: 1 / -1; margin: 5px 6px 0; }
+/* Encuadres de las portadas de Figma */
+.portada img[src$="/gardeners-world.jpg"] { transform: scale(1.68); transform-origin: 31% 33%; }
+.portada img[src$="/teatros-canal.jpg"] { transform: scale(1.62); transform-origin: 35% 29%; }
+.portada img[src$="/madrid-fw26.jpg"] { transform: scale(1.24); transform-origin: 50% 18%; }
+
+.portada img[src$="/5SOSCabecera.jpg"] { transform: scale(1.11); }
+@media (min-width: 801px) and (max-width: 1150px) {
+  .tarjetas { font-size: 9px; }
+  .tarjetas h2 { font-size: 11px; }
+  .portada { margin-bottom: 10px; }
+  .tarjetas p { margin-top: 3px; }
+   .tarjetas { row-gap: 16px; }
+}
+.portada img[src$="/portadas/TCPubli.jpg"] {
+  transform: scale(1.09);
+  transform-origin: center top;
+}
+
+@media (max-width: 800px) {
+  .ficha { --margen-ficha: 20px; }
+  .related.tarjetas { grid-template-columns: 1fr; gap: 22px; margin-inline: 5%; }
+}
+@media (max-width: 600px) {
+  .tarjetas h2 { font-size: 14px; }
+}
+
+main.tarjetas .portada img[src$="/402MADPortada.png"] { filter: brightness(.92); }

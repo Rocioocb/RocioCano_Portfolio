@@ -1,0 +1,23 @@
+@font-face {
+  font-family: Urbanist;
+  src: url('../../fonts/Urbanist/Urbanist-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Urbanist;
+  src: url('../../fonts/Urbanist/Urbanist-Italic-VariableFont_wght.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --display-font: Urbanist, Arial, sans-serif;
+  --body-font: Helvetica, Arial, sans-serif;
+}
+
+button { font-family: var(--display-font); }
+.contact-content > p { font-family: var(--body-font); }
+.hero { font-family: Ronda, Arial, sans-serif; }

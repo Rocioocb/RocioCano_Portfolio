@@ -1,0 +1,44 @@
+{
+  "imagenes": [
+    {
+      "src": "./assets/imgs/BandCamp/BCCartel.jpg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "Bandcamp"
+    },
+    {
+      "src": "./assets/imgs/GardenersWorld/GWPortada.jpeg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "Gardener's World"
+    },
+    {
+      "src": "./assets/imgs/Rakuten/RKPubli.jpg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "Rakuten TV"
+    },
+    {
+      "src": "./assets/imgs/TeatrosCanal/TCAmpliado.jpeg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "Teatros Canal"
+    },
+    {
+      "src": "./assets/imgs/PrimeraGenDigital/PGDDetalle.jpeg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "La Primera Generación Digital"
+    },
+    {
+      "src": "./assets/imgs/GardenersWorld/GWPliego.jpg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "Gardener's World"
+    },
+    {
+      "src": "./assets/imgs/Rakuten/RKMovil.jpeg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "Rakuten TV"
+    },
+    {
+      "src": "./assets/imgs/PrimeraGenDigital/PGDCamiseta.jpeg",
+      "alt": "Proyecto destacado de Rocío Cano",
+      "titulo": "La Primera Generación Digital"
+    }
+  ]
+}

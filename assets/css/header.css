@@ -1,0 +1,156 @@
+:root {
+  --header-top: clamp(24px, 2vw, 42px);
+  --header-height: calc(var(--header-top) + 22.8px);
+}
+.site-header {
+  --nav-right: 5.4%;
+  --nav-gap: 4vw;
+  --info-width: 4.5em;
+  --highlight: #f8f1df;
+  font: 400 12px/1.2 var(--display-font);
+}
+/* Cada enlace se mezcla por separado para conservar el negro del botón activo. */
+.site-header a {
+  position: fixed;
+  top: var(--header-top);
+  z-index: 20;
+  color: white;
+  mix-blend-mode: difference;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.site-header .brand {
+  left: 4.4%;
+  width: 88px;
+  height: 22.8px;
+}
+.site-header .brand img {
+  display: block;
+  margin: 3px 0 0 1px;
+  width: 86px;
+  height: 14px;
+  object-fit: fill;
+  filter: brightness(0) invert(1);
+}
+.site-header nav a {
+  box-sizing: border-box;
+  right: var(--nav-right);
+  font: inherit;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 4px 1em;
+  border: 0;
+  border-radius: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.site-header nav a:last-child { width: var(--info-width); }
+.site-header nav a:first-child {
+  right: calc(var(--nav-right) + var(--info-width) + var(--nav-gap));
+}
+.about-page .site-header { --highlight: white; }
+.site-header nav a:is(:hover, :focus-visible, :active, [aria-current]) {
+  mix-blend-mode: normal;
+  color: #000;
+  background: linear-gradient(var(--highlight) 0 0) center / 100% 1.4em no-repeat;
+}
+.site-header nav a:is(:active, [aria-current]) {
+  --highlight: #000;
+  color: #f8f1df;
+}
+@media (max-width: 700px) {
+  :root { --header-height: calc(var(--header-top) + 23.6px); }
+  .site-header { --nav-right: 5%; --nav-gap: 3vw; }
+  .site-header .brand { left: 5%; }
+  .site-header nav { font-size: 13px; }
+}
+
+/* El centro de la estrella coincide con el punto de clic. */
+.cursor-estrella { display: none; }
+@media (any-pointer: fine) and (forced-colors: none) {
+  html.con-estrella, html.con-estrella * { cursor: none !important; }
+  .con-estrella .cursor-estrella {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    z-index: 2147483647;
+    pointer-events: none;
+    mix-blend-mode: difference;
+    border: none;
+    outline: none;
+    box-shadow: none;
+  }
+  .cursor-estrella::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: white;
+    clip-path: polygon(50% 0, 62% 21%, 85.36% 14.64%, 79% 38%,
+      100% 50%, 79% 62%, 85.36% 85.36%, 62% 79%,
+      50% 100%, 38% 79%, 14.64% 85.36%, 21% 62%,
+      0 50%, 21% 38%, 14.64% 14.64%, 38% 21%);
+  }
+  .cursor-estrella.interactiva::before { transform: scale(1.45); }
+  @media (prefers-reduced-motion: no-preference) {
+    .cursor-estrella::before { transition: transform .16s ease-out; }
+  }
+}
+
+.site-header .menu-toggle { display:none; }
+@media (max-width:760px) {
+  .site-header.menu-ready .menu-toggle {
+    position:fixed;
+    z-index:22;
+    top:calc(var(--header-top) - 12px);
+    right:calc(5% - 10px);
+    display:grid;
+    align-content:center;
+    justify-content:center;
+    gap:5px;
+    width:44px;
+    height:44px;
+    padding:0;
+    margin:0;
+    border:0;
+    background:transparent;
+    color:white;
+    mix-blend-mode:difference;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .menu-toggle span { display:block; width:24px; height:2px; background:currentColor; }
+  .site-header.menu-ready .menu-toggle[aria-expanded=true] { display:none; }
+  .site-header.menu-ready nav {
+    display:none;
+    position:fixed;
+    z-index:21;
+    top:0;
+    right:0;
+    padding:calc(var(--header-top) - 12px) 5vw 16px 18px;
+    background:transparent;
+    --menu-label:white;
+    font:400 14px/1.2 var(--display-font);
+    align-items:center;
+    gap:clamp(12px, 5vw, 36px);
+  }
+  .site-header.menu-ready .menu-toggle[aria-expanded=true] + nav { display:flex; }
+  .site-header.menu-ready nav a:any-link {
+    position:static;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:44px;
+    min-width:44px;
+    width:auto;
+    padding:0 6px;
+    mix-blend-mode:normal;
+    color:#050505;
+    background:linear-gradient(var(--menu-label) 0 0) center / 100% 1.2em no-repeat;
+  }
+  .about-page .site-header.menu-ready nav,
+  .site-header.menu-ready nav.sobre-crema { --menu-label:#f8f1df; }
+  .site-header.menu-ready nav a:focus-visible { outline:1px solid currentColor; }
+}

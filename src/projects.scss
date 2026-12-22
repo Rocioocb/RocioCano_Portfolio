@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #050505;
+  background: white;
+  font: 11px/1.2 var(--display-font);
+  text-transform: uppercase;
+}
+a { color: inherit; text-decoration: none; }
+footer { display: flex; align-items: center; }
+main {
+  margin-inline: 4%;
+  padding-top: calc(var(--header-height) + clamp(24px, 2.7vw, 52px));
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(20px, 1.6vw, 32px) 1.25vw;
+  margin-bottom: clamp(50px, 5vw, 100px);
+}
+/* El enlace queda quieto para que el movimiento no interrumpa el hover. */
+main > a { position: relative; grid-column: span 2; }
+main > a:nth-child(-n+2) { grid-column: span 3; }
+footer { justify-content: center; color: white; background: black; min-height: 79px; }
+@media (max-width: 800px) {
+  main > a, main > a:nth-child(-n+2) { grid-column: auto; }
+
+  main { padding-top: calc(var(--header-height) + 50px); }
+  main { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
+}
+@media (max-width: 600px) {
+  main { margin-inline: 5%; }
+  main { grid-template-columns: minmax(0, 1fr); row-gap: 22px; }
+
+}

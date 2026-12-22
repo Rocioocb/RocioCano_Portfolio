@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Rocío Cano</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <script defer src="src/about.js"></script>
+  <link rel="stylesheet" href="assets/css/about.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <script defer src="src/header.js"></script>
+  <script defer src="src/cursor.js"></script>
+</head>
+<body class="about-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rocío Cano, inicio"><img src="assets/imgs/RocioCanoLogo.png" width="844" height="153" alt="Rocío Cano"></a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="menu-principal" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu-principal" aria-label="Principal">
+      <a href="proyects.html">Proyectos</a>
+      <a href="about.html" aria-current="page">Info</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro-scroll">
+    <section class="intro">
+      <div class="collage">
+      <div class="bio">
+        <h1><span class="line">¡Hola! Soy Rocío, diseñadora</span> <span class="line">gráfica residente en Madrid.</span></h1>
+        <p>Soy creativa, constante y ambiciosa, pero sobre todo una apasionada de mi trabajo. Para mí, el diseño forma el alma de un proyecto, lo convierte en algo que conecte, transmita y sea imposible de ignorar.</p>
+      </div>
+      <img class="steps" data-arrival="0,-1,0.3" src="assets/imgs/SOBREMI.jpg" alt="Rocío sentada en una escalera">
+      <img class="desk" data-arrival="0.09,1,0.4" src="assets/imgs/About/CafeManual.jpeg" alt="">
+      <img class="folder" data-arrival="0.19,-0.2,-1" src="assets/imgs/About/Fondo de “Folder” eliminado.png" alt="">
+      <img class="coffee" data-arrival="0.26,-0.1,1" src="assets/imgs/About/Fondo de “Cafe” eliminado.png" alt="">
+      <img class="camera" data-arrival="0.35,0.4,-1" src="assets/imgs/About/Fondo de “Kodak” eliminado.png" alt="">
+      <img class="pencil" data-arrival="0.43,-0.5,-1" src="assets/imgs/About/Fondo de “Lapiz” eliminado 2.png" alt="">
+      <img class="pods" data-arrival="0.52,0.5,1" src="assets/imgs/About/Fondo de “Chicpods” eliminado.png" alt="">
+    <address data-arrival="0.62,0,1" id="contacto">
+      <a href="https://instagram.com/ro.idml">(ig) ro.idml</a>
+      <a href="mailto:rociocanodesign@gmail.com">rociocanodesign@gmail.com</a>
+    </address>
+      <div class="intro-action">
+        <span>Scroll</span>
+        <a href="assets/docs/RocioCanoCVEuropass.pdf" download hidden>Descarga mi CV</a>
+        <svg aria-hidden="true" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M1 6h21M17 1l5 5-5 5"/></svg>
+      </div>
+      </div>
+    </section>
+    </div>
+    <section class="skills" aria-label="Especialidades">
+      <div class="choices">
+        <p><span class="line">Considero que mi punto fuerte es la construcción de</span> <span class="line">identidades visuales y publicaciones editoriales, pero soy</span> <span class="line">capaz de moverme en gran diversidad de ámbitos.</span></p>
+        <button aria-expanded="true" aria-controls="levels-0" data-project="1" data-name="Rakuten TV"><span>Identidad y UI/UX</span></button>
+        <button aria-expanded="false" aria-controls="levels-1" data-project="7" data-name="402-MAD"><span>Código creativo y web</span></button>
+        <button aria-expanded="false" aria-controls="levels-2" data-project="5" data-name="Madrid FW26"><span>Animación y audiovisual</span></button>
+        <button aria-expanded="false" aria-controls="levels-3" data-project="2" data-name="Gardener’s World Almanac"><span>Diseño editorial</span></button>
+        <div class="levels" id="levels-0">
+          <label>Illustrator<meter max="100" value="95"></meter>95%</label>
+          <label>Figma<meter max="100" value="90"></meter>90%</label>
+          <label>Procreate<meter max="100" value="60"></meter>60%</label>
+        </div>
+        <div class="levels" hidden id="levels-1">
+          <label>p5.js<meter max="100" value="70"></meter>70%</label>
+          <label>HTML/CSS/SASS<meter max="100" value="85"></meter>85%</label>
+          <label>JavaScript/JSON<meter max="100" value="70"></meter>70%</label>
+          <label>Processing<meter max="100" value="70"></meter>70%</label>
+        </div>
+        <div class="levels" hidden id="levels-2">
+          <label>After Effects<meter max="100" value="60"></meter>60%</label>
+          <label>Cinema 4D<meter max="100" value="30"></meter>30%</label>
+          <label>TouchDesigner<meter max="100" value="60"></meter>60%</label>
+          <label>Resolume Arena<meter max="100" value="50"></meter>50%</label>
+          <label>Premiere<meter max="100" value="60"></meter>60%</label>
+        </div>
+        <div class="levels" hidden id="levels-3">
+          <label>InDesign<meter max="100" value="95"></meter>95%</label>
+          <label>Photoshop<meter max="100" value="85"></meter>85%</label>
+          <label>Lightroom<meter max="100" value="90"></meter>90%</label>
+        </div>
+      </div>
+      <a class="work" href="project.html?id=1">
+        <img src="assets/imgs/Rakuten/RKMarquesina.JPG" alt="">
+        <span><b>Rakuten TV</b> <span aria-hidden="true">⟶</span></span>
+      </a>
+    </section>
+    <section class="memorias" aria-label="Mi recorrido">
+      <div class="memorias-vista">
+        <p>Desde pequeña, el arte y el diseño han sido mi forma natural de entender el mundo. Supe que esto era lo mío antes incluso de saber hablar.</p>
+        <div class="memorias-fotos">
+          <img loading="lazy" src="assets/imgs/About/MiniYo.JPG" alt="Rocío de pequeña">
+          <img loading="lazy" src="assets/imgs/About/Yayo.jpeg" alt="Mi yayo">
+          <img loading="lazy" src="assets/imgs/About/Cianotipia.jpeg" alt="Cianotipia">
+          <img loading="lazy" src="assets/imgs/About/Flores.jpeg" alt="Flores">
+          <img loading="lazy" src="assets/imgs/About/Monet.jpeg" alt="Monet">
+          <img loading="lazy" src="assets/imgs/About/Oporto.jpeg" alt="Oporto">
+        </div>
+        <p>Me encantaría poder trabajar con un equipo que comparta mi pasión.</p>
+      </div>
+    </section>
+  </main>
+  <footer>2026 Rocío Cano All Rights Reserved</footer>
+</body>
+</html>
