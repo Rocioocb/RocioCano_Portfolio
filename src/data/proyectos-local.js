@@ -75,7 +75,7 @@ mostrar([
       "./assets/imgs/TeatrosCanal/TCEntrada.jpg",
       {
         "pareja": [
-          "./assets/imgs/TeatrosCanal/TCProgramación.jpg",
+          "./assets/imgs/TeatrosCanal/TCProgramación.jpg",
           "./assets/imgs/TeatrosCanal/TCPrograma.jpg"
         ]
       },
@@ -160,7 +160,7 @@ mostrar([
         "segundosPorVuelta": 36,
         "panoramica": true,
         "carrusel": [
-          "./assets/imgs/Chimpatia/CHCampaña.jpg"
+          "./assets/imgs/Chimpatia/CHCampaña.jpg"
         ]
       },
       "./assets/imgs/Chimpatia/CHTaza.jpg"
